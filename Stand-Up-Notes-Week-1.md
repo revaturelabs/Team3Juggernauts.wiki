@@ -1,4 +1,4 @@
-# Stand Up Notes 07/07/2022 GOAL: Work on front end by next week
+### Stand Up Notes 07/07/2022 GOAL: Work on front end by next week
 
 Alec Clifton - 
 Workload - Accounts - User - Employee
@@ -29,8 +29,7 @@ Workload - Learning Java syntax
 Road Blocks - Familiarity with Java
 
 
-Stand Up Notes
-07/08/2022
+### 07/08/2022
 Reevaluate App Designs
 
 Alec Clifton - 

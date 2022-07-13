@@ -63,3 +63,35 @@ Sagar Amin:
 Progress-
 Road Blocks-
 Workload-
+
+07/13/22 Goal: Creating our models for our data to be inserted into the DB.
+
+Alec Clifton: 
+Progress- Lots of progress with unit testing and logging.
+Road Blocks- just need more time
+Workload- Unit testing and logging still need work.
+
+Eric Rodriguez: 
+Progress- functional application with data retention
+Road Blocks- Unit testing 
+Workload- Creating our models for our data to be inserted into the DB.
+
+Jacob Gravely: 
+Progress- finished the entire UI. Everything is functions
+Road Blocks- UI lead to some bugs. 
+Workload- just a little bit of coverage with unit tests, logging, and DB work. 
+
+Joseph Walker: 
+Progress- Program is functional and ready for DB work and additional testing. 
+Road Blocks- DB knowledge
+Workload- JUnit testing, going over DB's, and updating model.  
+
+Josh Reiten: 
+Progress- Majority of app is finished. just need to implement db functionality. 
+Road Blocks- logging
+Workload- Creating our models for our data to be inserted into the DB. research more logging if possible.
+
+Sagar Amin: 
+Progress- 
+Road Blocks- 
+Workload-

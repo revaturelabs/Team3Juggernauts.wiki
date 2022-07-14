@@ -64,7 +64,8 @@ Progress-
 Road Blocks-
 Workload-
 
-07/13/22 Goal: Creating our models for our data to be inserted into the DB.
+### 07/13/22 
+Goal: Creating our models for our data to be inserted into the DB.
 
 Alec Clifton: 
 Progress- Lots of progress with unit testing and logging.
@@ -95,3 +96,34 @@ Sagar Amin:
 Progress- 
 Road Blocks- 
 Workload-
+
+### 07/12/22 
+Goal: Begin implementing JDBC functionality
+
+Alec Clifton: 
+Progress- Unit testing! have 18% coverage!
+Road Blocks- troubleshooting connectionManager / JDBC
+Workload- troubleshooting connectionManager / JDBC
+
+Eric Rodriguez: 
+Progress- Testing has made progress. 
+Road Blocks- Testing has created a few roadblocks as far as testing structure.
+Workload- Continue troubleshooting testing and JDBC.
+
+Jacob Gravely: 
+Progress- got UI working, testing is done
+Road Blocks- n/a
+Workload- JDBC set up
+
+Joseph Walker: 
+Progress- Breakthough with JUnit testing. Coverage is good.
+Road Blocks- JDBC / connectionManager implementation. 
+Workload- Databases, tweaking implementation of arrays
+
+Josh Reiten: 
+Progress- Majority of app is implemented and tested
+Road Blocks-  JDBC 
+Workload- Have to set up JDBC, and create a few functions both in java and sql
+
+Sagar Amin: Progress- Road Blocks- Workload-
+

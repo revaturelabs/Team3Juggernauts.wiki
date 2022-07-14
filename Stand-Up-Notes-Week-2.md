@@ -97,7 +97,7 @@ Progress-
 Road Blocks- 
 Workload-
 
-### 07/12/22 
+### 07/14/22 
 Goal: Begin implementing JDBC functionality
 
 Alec Clifton: 

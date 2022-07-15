@@ -125,5 +125,32 @@ Progress- Majority of app is implemented and tested
 Road Blocks-  JDBC 
 Workload- Have to set up JDBC, and create a few functions both in java and sql
 
-Sagar Amin: Progress- Road Blocks- Workload-
+
+### 07/15/22 
+Goal: Continue Implementing JDBC in projects
+
+Alec Clifton: 
+Progress- created array to log username and password. 
+Road Blocks- Working on arrays and JDBC 
+Workload- Working on arrays and JDBC, logging
+
+Eric Rodriguez: 
+Progress- JDBC, fixed some git issues
+Road Blocks- JDBC
+Workload- JDBC
+
+Jacob Gravely: 
+Progress- Most JDBC is done, just unit testing JDBC
+Road Blocks- n/a
+Workload- just unit testing JDBC
+
+Joseph Walker: 
+Progress- JUnit testing is basically done. -looked into PostgreSQL.
+Road Blocks- working on fundamental knowledge of JDBC
+Workload- restructuring arrays to be compatible with JDBC
+
+Josh Reiten: 
+Progress- implemented some JDBC and started designing DB methods
+Road Blocks- time management skills
+Workload- finish DB method testing and implementation.
 

@@ -1,1 +1,27 @@
-something
+### 07/18/22 
+Goal: Working with database implementation
+
+Alec Clifton: 
+Progress- designed and implemented majority of the app
+Road Blocks- savings data into correct data structure, database
+Workload- Database implementation
+
+Eric Rodriguez: 
+Progress- JDBC connection is completed.
+Road Blocks- continue finding design issues, leading to having to refactor previous code (2 steps forward, 1 step back)
+Workload- get as close to complete as possible
+
+Jacob Gravely: 
+Progress- everything's done besides
+Road Blocks- n/a
+Workload- logging
+
+Joseph Walker: 
+Progress- got database connection
+Road Blocks- inexperience and "not knowing what i dont know"
+Workload- Structuring database and queries for JDBC
+
+Josh Reiten: 
+Progress- Got all user stories implemented, and achieved 100% data retention.
+Road Blocks- n/a
+Workload- Logging, and javadocs

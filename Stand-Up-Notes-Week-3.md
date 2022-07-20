@@ -52,3 +52,31 @@ Josh Reiten:
 Progress- Got all user stories implemented, and achieved 100% data retention.
 Road Blocks- n/a
 Workload- Logging, and javadocs
+
+### 07/12/22
+Goal: 
+
+Alec Clifton: 
+Progress- Get Database set up
+Road Blocks- Previous transactions
+Workload- get balances variable to reference to specific users
+
+Eric Rodriguez:
+Progress-  JDBC connection is completed.
+Road Blocks- continue finding design issues, leading to having to refactor previous code (2 steps forward, 1 step back)
+Workload- testing
+
+Jacob Gravely: 
+Progress- Everything is done. 
+Road Blocks- n/a
+Workload- write notes and work on presentation
+
+Joseph Walker: 
+Progress- logging has been set up! 
+Road Blocks- curating notes for presentation
+Workload- finish documentation
+
+Josh Reiten: 
+Progress-
+Road Blocks-
+Workload- Finish up documentation and logging

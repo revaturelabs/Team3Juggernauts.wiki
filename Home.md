@@ -3,7 +3,7 @@ We the best.
 TEMPLATE
 ========
 
-07/12/22
+### 07/12/22
 Goal: 
 
 Alec Clifton: 
@@ -29,9 +29,3 @@ Workload-
 Josh Reiten: 
 Progress-
 Road Blocks-
-Workload-
-
-Sagar Amin: 
-Progress- 
-Road Blocks- 
-Workload-

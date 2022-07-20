@@ -26,7 +26,8 @@ Progress- Got all user stories implemented, and achieved 100% data retention.
 Road Blocks- n/a
 Workload- Logging, and javadocs
 
-### 07/19/22 Goal:
+### 07/19/22 
+Goal: 
 
 Alec Clifton: 
 Progress- established jdbc repositories. 
@@ -53,8 +54,8 @@ Progress- Got all user stories implemented, and achieved 100% data retention.
 Road Blocks- n/a
 Workload- Logging, and javadocs
 
-### 07/12/22
-Goal: 
+### 07/20/22
+Goal: Finish Up Projects!
 
 Alec Clifton: 
 Progress- Get Database set up

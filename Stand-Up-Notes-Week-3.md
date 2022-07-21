@@ -81,3 +81,16 @@ Josh Reiten:
 Progress-
 Road Blocks-
 Workload- Finish up documentation and logging
+
+### 07/21/22
+Goal: Rest and relaxation
+
+Alec Clifton: Progress- Presented P0! Road Blocks- The future Workload- Rest and relaxation
+
+Eric Rodriguez: Progress- Presented P0! Road Blocks- The future Workload- Rest and relaxation
+
+Jacob Gravely: Progress- Presented P0! Road Blocks- The future Workload- Rest and relaxation
+
+Joseph Walker: Progress- Presented P0! Road Blocks- The future Workload- Rest and relaxation
+
+Josh Reiten: Progress- Presented P0! Road Blocks- The future Workload- Rest and relaxation

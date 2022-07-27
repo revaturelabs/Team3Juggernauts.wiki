@@ -53,3 +53,31 @@ Josh Reiten:
 Progress- SQL is good to go for p1
 Road Blocks- understanding everything
 Workload- Writing tests for p1
+
+### 07/27/22
+Goal: Study and continue development 
+
+Alec Clifton: 
+Progress- studied up a bit
+Road Blocks- n/a
+Workload- Make some servlet classes
+
+Eric Rodriguez:
+Progress- brushing up intermediate java on codecademy
+Road Blocks- n/a
+Workload- continue working on java knowledge
+
+Jacob Gravely: 
+Progress- n/a
+Road Blocks- n/a
+Workload- get database work done
+
+Joseph Walker: 
+Progress- established models
+Road Blocks- creating tests for the service classes 
+Workload- creating tests for the service classes
+
+Josh Reiten: 
+Progress- learned about enums
+Road Blocks- maintain a positive mindset
+Workload- study

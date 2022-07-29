@@ -82,7 +82,7 @@ Progress- learned about enums
 Road Blocks- maintain a positive mindset
 Workload- study
 
-### 07/12/22
+### 07/28/22
 Goal: Work on p1
 
 Alec Clifton: 
@@ -110,7 +110,7 @@ Progress- Gained understanding of streams and functional interfaces
 Road Blocks- time management
 Workload- Continue studying
 
-### 07/12/22
+### 07/29/22
 Goal:  Projects and exercise
 
 Alec Clifton: 

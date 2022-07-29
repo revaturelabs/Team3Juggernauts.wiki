@@ -109,3 +109,31 @@ Josh Reiten:
 Progress- Gained understanding of streams and functional interfaces
 Road Blocks- time management
 Workload- Continue studying
+
+### 07/12/22
+Goal:  Projects and exercise
+
+Alec Clifton: 
+Progress- Models, repos. Worked on servlets. Got database.
+Road Blocks- servlets, tomcat
+Workload- servlets, tomcat
+
+Eric Rodriguez:
+Progress- worked on p1. database worked on. Studied.
+Road Blocks- Understanding docker
+Workload- Docker stuff
+
+Jacob Gravely: 
+Progress- Got models, db, and repos done and tested.
+Road Blocks- n/a
+Workload- Docker stuff, set up servlets
+
+Joseph Walker: 
+Progress- JUnit testing started, started working on services
+Road Blocks- having the time to rewatch all videos
+Workload- developing services, junit testing and repo's.
+
+Josh Reiten: 
+Progress- Studied advanced java
+Road Blocks- having the time to rewatch all videos
+Workload- working p1, docker

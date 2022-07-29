@@ -81,3 +81,31 @@ Josh Reiten:
 Progress- learned about enums
 Road Blocks- maintain a positive mindset
 Workload- study
+
+### 07/12/22
+Goal: Work on p1
+
+Alec Clifton: 
+Progress- EC2 set up, 
+Road Blocks- Connecting to the EC2
+Workload- Working on p1
+
+Eric Rodriguez:
+Progress- studying via codecademy
+Road Blocks- none right now
+Workload- work on p1
+
+Jacob Gravely: 
+Progress- Got database set up, wrote repository classes
+Road Blocks- n/a
+Workload- write unit tests for p1
+
+Joseph Walker: 
+Progress- Gain stronger foundations of collections and streams
+Road Blocks- staying on track, and keeping the concepts simple, constructing unit test
+Workload- service classes and unit tests
+
+Josh Reiten: 
+Progress- Gained understanding of streams and functional interfaces
+Road Blocks- time management
+Workload- Continue studying

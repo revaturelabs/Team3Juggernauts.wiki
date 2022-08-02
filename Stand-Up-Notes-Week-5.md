@@ -25,3 +25,31 @@ Josh Reiten:
 Progress- Set up a bunch of services, tests, repository
 Road Blocks- hard to grasp concept of a web app
 Workload- continue services implementation on p1
+
+### 08/02/22
+Goal: Research RESTFUL APIs and continue on p1.
+
+Alec Clifton: 
+Progress- Researched a lot about servlets
+Road Blocks- Still needs more understanding about servlets
+Workload- continue work on servlets
+
+Eric Rodriguez:
+Progress- Working on structure, avoiding big bang dev cycle.
+Road Blocks- Not enough time in the day.
+Workload- Working on unit testing.
+
+Jacob Gravely: 
+Progress- finished all functional aspects of app, 
+Road Blocks- Docker bugs
+Workload- unit testing
+
+Joseph Walker: 
+Progress- Services are mostly complete
+Road Blocks- finishing the repos, as they 
+Workload- finish services and repos
+
+Josh Reiten: 
+Progress- Repos and validation are mostly done.
+Road Blocks- still need majority of web work to be done
+Workload- still need majority of web work to be done

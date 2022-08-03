@@ -53,3 +53,31 @@ Josh Reiten:
 Progress- Repos and validation are mostly done.
 Road Blocks- still need majority of web work to be done
 Workload- still need majority of web work to be done
+
+### 08/03/22
+Goal: Working on p1
+
+Alec Clifton: 
+Progress-  Worked on repos and services
+Road Blocks- servlets
+Workload- servlets 
+
+Eric Rodriguez:
+Progress- Unit testing is going well
+Road Blocks- Not enough time
+Workload- Logging and continue unit testing
+
+Jacob Gravely: 
+Progress- Finished servlets
+Road Blocks- n/a
+Workload- set up unit testing
+
+Joseph Walker: 
+Progress- finished services, got started on repos
+Road Blocks- incorporating servlets and having the time to finish
+Workload- have to restructure database
+
+Josh Reiten: 
+Progress- validation is complete
+Road Blocks- Login implementation, not enough time
+Workload- servlets

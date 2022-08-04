@@ -81,3 +81,31 @@ Josh Reiten:
 Progress- validation is complete
 Road Blocks- Login implementation, not enough time
 Workload- servlets
+
+### 07/12/22
+Goal: Finish p1
+
+Alec Clifton: 
+Progress- Services and repos are done. 
+Road Blocks- servlets and unit testing
+Workload- Servlets and unit testing
+
+Eric Rodriguez:
+Progress-
+Road Blocks-
+Workload-
+
+Jacob Gravely: 
+Progress- Pretty much done
+Road Blocks- n/a
+Workload- connect it to aws and practice presentation
+
+Joseph Walker: 
+Progress- Repositories are done
+Road Blocks- servlets and junit
+Workload- servlets and junit
+
+Josh Reiten: 
+Progress- Repos, services, and validation 
+Road Blocks- servlets, log in
+Workload- servlets, documentation and logging

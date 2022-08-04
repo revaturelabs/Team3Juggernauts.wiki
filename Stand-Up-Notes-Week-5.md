@@ -82,7 +82,7 @@ Progress- validation is complete
 Road Blocks- Login implementation, not enough time
 Workload- servlets
 
-### 07/12/22
+### 08/04/22
 Goal: Finish p1
 
 Alec Clifton: 

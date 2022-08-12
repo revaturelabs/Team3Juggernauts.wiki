@@ -37,3 +37,32 @@ Josh Reiten:
 Progress- Learning about more about spring
 Road Blocks- understanding spring
 Workload- Implement repo classes, finish portfolio, 
+
+### 08/12/22
+Goal: Finish majority of backend development
+
+Alec Clifton: 
+Progress- Furthered understanding of spring / spring boot
+Road Blocks- getting web services connected
+Workload- getting web services connected
+
+Eric Rodriguez:
+Progress- Furthered understanding of spring / spring boot, continued work on front end design
+Road Blocks- getting web services connected
+Workload- getting web services connected, work on front end
+
+Jacob Gravely: 
+Progress- figured out majority of login
+Road Blocks- getting a bunch errors
+Workload- continuing work on login feature
+
+Joseph Walker: 
+Progress- understand controllers and how they work with services
+Road Blocks- getting everything connected
+Workload- connecting web services, 
+
+Josh Reiten: 
+Progress- got web services connected to database operations.
+Road Blocks- have to study certain aspects of spring more
+Workload- have to study certain aspects of spring more
+

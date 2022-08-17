@@ -53,3 +53,31 @@ Josh Reiten:
 Progress- finished relationships between models, began to do service work
 Road Blocks- spring unit testing
 Workload- finish service and unit tests 
+
+### 07/12/22
+Goal: Start connecting backend to frontend, tweaking things as needed.
+
+Alec Clifton: 
+Progress- Services and controller and learning testing within spring
+Road Blocks- Understanding json from frontend to backend
+Workload- connecting backend to frontend
+
+Eric Rodriguez:
+Progress- got html and most of Css finished 
+Road Blocks- css not working as intended
+Workload- connecting backend to frontend
+
+Jacob Gravely: 
+Progress- email verification system is complete, started on codepipeline
+Road Blocks- cannot connect to RDS database
+Workload- integrating codepipeline
+
+Joseph Walker: 
+Progress-  Services and controller and learning testing within spring
+Road Blocks- Understanding json from frontend to backend
+Workload- connecting backend to frontend
+
+Josh Reiten: 
+Progress-  Services and controller and learning testing within spring, unit testing is done!
+Road Blocks- managing timelines
+Workload- connecting backend to frontend

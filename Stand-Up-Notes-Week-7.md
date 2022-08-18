@@ -81,3 +81,31 @@ Josh Reiten:
 Progress-  Services and controller and learning testing within spring, unit testing is done!
 Road Blocks- managing timelines
 Workload- connecting backend to frontend
+
+### 08/18/22
+Goal: Finish p2
+
+Alec Clifton: 
+Progress- Studied a lot about javascript and specifically fetch api
+Road Blocks- Working as a team to get the frontend connected to the backend
+Workload- Working as a team to get the frontend connected to the backend
+
+Eric Rodriguez:
+Progress- Utilized swapi as a stand in for the Habit.io app.
+Road Blocks- Getting everything done in time
+Workload- Working as a team to get the frontend connected to the backend
+
+Jacob Gravely: 
+Progress- Finished codepipeline -> All AWS is working
+Road Blocks- n/a
+Workload- Working as a team to get the frontend connected to the backend
+
+Joseph Walker: 
+Progress- Learned more about api endpoints. 
+Road Blocks- tbd
+Workload- Working as a team to get the frontend connected to the backend
+
+Josh Reiten: 
+Progress- finished date utility class. implementing the routine task logic. 
+Road Blocks- tbd
+Workload- Working as a team to get the frontend connected to the backend
